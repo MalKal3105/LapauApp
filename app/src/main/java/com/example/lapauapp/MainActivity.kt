@@ -47,7 +47,7 @@ import androidx.compose.animation.shrinkVertically
 val Cream     = Color(0xFFFFF8F0)
 val WarmOrange  = Color(0xFFFF6B35)
 val DeepBrown   = Color(0xFF2C1810)
-val CardBg      = Color(0xFFFF6B35)
+val CardBg      = Color(0xFFFFF8F0)
 val StarYellow  = Color(0xFFFFB800)
 val TagRed      = Color(0xFFE53935)
 
