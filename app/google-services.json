@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "806922633513",
+    "project_id": "lapauapp",
+    "storage_bucket": "lapauapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:806922633513:android:208b743183056858f9f738",
+        "android_client_info": {
+          "package_name": "com.example.lapauapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAfJND1hvwpfpqA1NX42nwUH2afXG3vcUs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
